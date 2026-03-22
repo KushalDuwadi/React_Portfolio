@@ -1,0 +1,61 @@
+/* Footer.css */
+
+.footer-section {
+  background-color: #1e1e1e; /* dark terminal background */
+  color: #c5c6c7;           /* light gray text */
+  padding: 2rem 0;
+  font-family: 'Courier New', Courier, monospace;
+  border-top: 2px solid #333; /* subtle top border */
+}
+
+.footer-section .container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-section p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #c5c6c7;
+}
+
+.footer-section p span {
+  color: #00ff00; /* green for terminal effect if needed */
+}
+
+.footer-section a {
+  color: #00bfff; /* links in light blue */
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+  color: #1e90ff;
+}
+
+/* optional: small heart animation */
+.footer-section p span.heart {
+  color: red;
+  animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+/* responsive adjustments */
+@media (max-width: 600px) {
+  .footer-section {
+    text-align: center;
+  }
+  .footer-section .container {
+    align-items: center;
+  }
+}

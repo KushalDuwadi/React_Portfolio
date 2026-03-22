@@ -1,0 +1,57 @@
+.terminal-card {
+  background: #0d1117;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #1f2937;
+  margin-top: 20px;
+}
+
+.terminal-header {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  background: #161b22;
+  gap: 8px;
+}
+
+.circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.red {
+  background: #ff5f56;
+}
+.yellow {
+  background: #ffbd2e;
+}
+.green {
+  background: #27c93f;
+}
+
+.terminal-header span {
+  margin-left: auto;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.terminal-body {
+  padding: 15px;
+  font-family: monospace;
+  color: #e5e7eb;
+}
+
+.prompt {
+  color: #22c55e;
+}
+
+.cursor-blink {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
